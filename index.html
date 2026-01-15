@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Laboratorios - Aplicación de Sistemas Operativos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1 class="title">Aplicación de Sistemas Operativos</h1>
+                    <p class="subtitle">Informe de Mini-Laboratorios</p>
+                </div>
+                <div class="info-section">
+                    <p><strong>Docente:</strong> Ing. Eleana Villota</p>
+                    <p><strong>Nivel:</strong> 5to Nivel</p>
+                    <p><strong>Carrera:</strong> Tecnologías de la Información - Ingeniería</p>
+                    <p><strong>Institución:</strong> ESPE</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#lab1" class="nav-link active">Laboratorio 1</a></li>
+                <li><a href="#lab2" class="nav-link">Laboratorio 2</a></li>
+                <li><a href="#lab3" class="nav-link">Laboratorio 3</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+
+            <!-- Laboratorio 1 -->
+            <section id="lab1" class="lab-section">
+                <div class="lab-header">
+                    <span class="lab-badge">Laboratorio 1</span>
+                    <h2 class="lab-title">Servicios de Red e Infraestructura</h2>
+                </div>
+
+                <div class="lab-content">
+                    <!-- Layout de 2 columnas: Video + Detalles -->
+                    <div class="two-column-layout">
+                        <!-- Columna del Video -->
+                        <div class="video-column">
+                            <div class="video-wrapper-html5">
+                                <video controls controlsList="nodownload" preload="metadata">
+                                    <source src="https://www.dropbox.com/scl/fi/osuxjqeyynkbsy30abq51/Tema-5.mp4?rlkey=nzakei7fs0u4k6fqael6xenze&st=29buwcro&raw=1" type="video/mp4">
+                                    Tu navegador no soporta el elemento de video HTML5.
+                                </video>
+                            </div>
+                            <p class="video-caption">Video demostrativo del Laboratorio 1 - Servicios de Red e Infraestructura</p>
+                        </div>
+
+                        <!-- Columna de Detalles -->
+                        <div class="details-column">
+                            <h3>Objetivo General</h3>
+                            <p>Evaluar la capacidad del estudiante para analizar, probar y comprender el funcionamiento de aplicaciones colaborativas, mecanismos de sincronización, seguridad de datos y conceptos de servicios de red.</p>
+
+                            <div class="detail-box">
+                                <h4>Servicios Utilizados</h4>
+                                <ul class="service-list">
+                                    <li><strong>DNS (Domain Name System):</strong> Traduce nombres de dominio a direcciones IP. Esencial para la navegación web.</li>
+                                    <li><strong>DHCP:</strong> Asigna automáticamente direcciones IP, máscara de red y gateway a dispositivos.</li>
+                                    <li><strong>Speedtest:</strong> Mide ancho de banda, latencia y velocidad de conexión.</li>
+                                    <li><strong>Google Docs:</strong> Servicio colaborativo con sincronización en tiempo real.</li>
+                                </ul>
+                            </div>
+
+                            <div class="commands-box">
+                                <h4>Comandos Principales</h4>
+                                <div class="command-item">
+                                    <code>ipconfig</code> <span class="os-badge">Windows</span>
+                                    <p>Muestra la configuración de red: IP, máscara, gateway, DNS</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>ifconfig</code> o <code>ip a</code> <span class="os-badge linux">Linux/Mac</span>
+                                    <p>Muestra interfaces de red y su configuración</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>tracert google.com</code> <span class="os-badge">Windows</span>
+                                    <p>Rastrea la ruta de paquetes hasta el destino</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>traceroute google.com</code> <span class="os-badge linux">Linux/Mac</span>
+                                    <p>Analiza saltos y latencia en la ruta de red</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actividades Realizadas -->
+                    <div class="lab-description">
+                        <h3>Actividades Realizadas</h3>
+                        <div class="activities-grid">
+                            <div class="activity-card">
+                                <h4>Parte 1</h4>
+                                <p><strong>Diagnóstico de red y análisis</strong></p>
+                                <ul>
+                                    <li>Ejecución de ipconfig/ifconfig</li>
+                                    <li>Identificación de IP, máscara, gateway y DNS</li>
+                                    <li>Análisis con traceroute</li>
+                                    <li>Interpretación de saltos y latencia</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Parte 2</h4>
+                                <p><strong>Prueba de sincronización</strong></p>
+                                <ul>
+                                    <li>Edición en Google Docs</li>
+                                    <li>Prueba de velocidad con Speedtest</li>
+                                    <li>Análisis de latencia y throughput</li>
+                                    <li>Evaluación del impacto en aplicaciones colaborativas</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Parte 3</h4>
+                                <p><strong>Agente móvil</strong></p>
+                                <ul>
+                                    <li>Creación de archivo JSON</li>
+                                    <li>Cálculo de hash SHA-256</li>
+                                    <li>Análisis de integridad de datos</li>
+                                    <li>Concepto de agentes móviles distribuidos</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Parte 4</h4>
+                                <p><strong>Seguridad</strong></p>
+                                <ul>
+                                    <li>Verificación de 2FA (Autenticación de dos factores)</li>
+                                    <li>Gestión de permisos en documentos</li>
+                                    <li>Análisis de riesgos de compartir enlaces</li>
+                                    <li>Configuración de accesos públicos vs privados</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Laboratorio 2 -->
+            <section id="lab2" class="lab-section">
+                <div class="lab-header">
+                    <span class="lab-badge">Laboratorio 2</span>
+                    <h2 class="lab-title">Autenticación en Arquitectura Cliente-Servidor</h2>
+                </div>
+
+                <div class="lab-content">
+                    <!-- Layout de 2 columnas: Video + Detalles -->
+                    <div class="two-column-layout">
+                        <!-- Columna del Video -->
+                        <div class="video-column">
+                            <div class="video-wrapper-html5">
+                                <video controls controlsList="nodownload" preload="metadata">
+                                    <source src="https://www.dropbox.com/scl/fi/5vfrar6b1tjnk1jgcf4lq/Tema-6.mp4?rlkey=5o5hx71038fevxrclxc0ve6xh&st=cj26tb68&raw=1" type="video/mp4">
+                                    Tu navegador no soporta el elemento de video HTML5.
+                                </video>
+                            </div>
+                            <p class="video-caption">Video demostrativo del Laboratorio 2 - Autenticación Cliente-Servidor</p>
+                        </div>
+
+                        <!-- Columna de Detalles -->
+                        <div class="details-column">
+                            <h3>Objetivo</h3>
+                            <p>Verificar y comprender el proceso de autenticación local y remota en una arquitectura cliente–servidor, identificando dónde se validan las credenciales y las diferencias entre Windows y Linux.</p>
+
+                            <h3>Escenario</h3>
+                            <p>Entorno virtualizado con Cliente Windows, Servidor Windows, Cliente Linux y Servidor Linux conectados a la misma red virtual.</p>
+
+                            <div class="detail-box">
+                                <h4>Servicios de Autenticación Remota</h4>
+                                <ul class="service-list">
+                                    <li><strong>SSH (Secure Shell):</strong> Protocolo para acceso remoto seguro a sistemas Linux/Unix. Usa puerto 22. Permite administración mediante terminal cifrada.</li>
+                                    <li><strong>RDP (Remote Desktop Protocol):</strong> Protocolo de Microsoft para escritorio remoto en Windows. Usa puerto 3389. Proporciona interfaz gráfica completa.</li>
+                                    <li><strong>SAM (Security Accounts Manager):</strong> Base de datos local de Windows que almacena cuentas de usuario y contraseñas cifradas.</li>
+                                    <li><strong>/etc/shadow:</strong> Archivo Linux que almacena hashes de contraseñas de forma segura.</li>
+                                </ul>
+                            </div>
+
+                            <div class="commands-box">
+                                <h4>Comandos Principales</h4>
+                                <div class="command-item">
+                                    <code>systemctl status ssh</code> <span class="os-badge linux">Linux</span>
+                                    <p>Verifica el estado del servicio SSH en el servidor</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>ssh usuario@IP_SERVIDOR</code> <span class="os-badge linux">Linux</span>
+                                    <p>Conecta remotamente al servidor vía SSH</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>mstsc</code> <span class="os-badge">Windows</span>
+                                    <p>Abre la herramienta de Conexión a Escritorio Remoto</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>systeminfo | findstr /B /C:"Domain"</code> <span class="os-badge">Windows</span>
+                                    <p>Muestra información del dominio del sistema</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actividades Realizadas -->
+                    <div class="lab-description">
+                        <h3>Actividades Realizadas</h3>
+                        <div class="activities-grid">
+                            <div class="activity-card">
+                                <h4>Actividad 1</h4>
+                                <p><strong>Autenticación Local</strong></p>
+                                <ul>
+                                    <li>Inicio de sesión en Windows (validación contra SAM local)</li>
+                                    <li>Inicio de sesión en Linux (validación contra /etc/shadow)</li>
+                                    <li>Verificación de que las credenciales se validan localmente</li>
+                                    <li>Identificación del usuario activo en cada sistema</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Actividad 2</h4>
+                                <p><strong>SSH en Linux</strong></p>
+                                <ul>
+                                    <li>Verificación del servicio SSH con systemctl</li>
+                                    <li>Conexión remota desde cliente a servidor</li>
+                                    <li>Autenticación remota con credenciales del servidor</li>
+                                    <li>Validación en el servidor, no en el cliente</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Actividad 3</h4>
+                                <p><strong>RDP en Windows</strong></p>
+                                <ul>
+                                    <li>Habilitación de Escritorio Remoto en el servidor</li>
+                                    <li>Configuración de usuarios con permisos RDP</li>
+                                    <li>Conexión mediante mstsc desde el cliente</li>
+                                    <li>Validación de credenciales en el servidor remoto</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Actividad 4</h4>
+                                <p><strong>Comparación de Autenticación</strong></p>
+                                <ul>
+                                    <li>Windows Local: SAM en la máquina local</li>
+                                    <li>Windows Remoto (RDP): SAM en el servidor</li>
+                                    <li>Linux Local: /etc/shadow en la máquina local</li>
+                                    <li>Linux Remoto (SSH): /etc/shadow en el servidor</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Laboratorio 3 -->
+            <section id="lab3" class="lab-section">
+                <div class="lab-header">
+                    <span class="lab-badge">Laboratorio 3</span>
+                    <h2 class="lab-title">Gestión y Seguridad con Active Directory</h2>
+                </div>
+
+                <div class="lab-content">
+                    <!-- Layout de 2 columnas: Video + Detalles -->
+                    <div class="two-column-layout">
+                        <!-- Columna del Video -->
+                        <div class="video-column">
+                            <div class="video-wrapper-html5">
+                                <video controls controlsList="nodownload" preload="metadata">
+                                    <source src="https://www.dropbox.com/scl/fi/5y4lkr3jpjx69hfv2jzar/Tema-7.mp4?rlkey=enwz8glnbhxz7p4zqbfomsgmz&st=sn542bno&raw=1" type="video/mp4">
+                                    Tu navegador no soporta el elemento de video HTML5.
+                                </video>
+                            </div>
+                            <p class="video-caption">Video demostrativo del Laboratorio 3 - Active Directory</p>
+                        </div>
+
+                        <!-- Columna de Detalles -->
+                        <div class="details-column">
+                            <h3>Objetivo</h3>
+                            <p>Gestionar usuarios y grupos en Active Directory, aplicar autenticación centralizada y analizar eventos de seguridad relacionados con accesos.</p>
+
+                            <h3>Arquitectura</h3>
+                            <div class="architecture-info">
+                                <p><strong>Servidor:</strong> Windows Server con AD DS</p>
+                                <p><strong>Cliente:</strong> Windows 10/11 unido al dominio</p>
+                                <p><strong>Escenario:</strong> Empresa con administración centralizada mediante Active Directory</p>
+                            </div>
+
+                            <div class="detail-box">
+                                <h4>Servicios de Active Directory</h4>
+                                <ul class="service-list">
+                                    <li><strong>AD DS (Active Directory Domain Services):</strong> Servicio de directorio centralizado que almacena información de usuarios, grupos y recursos de red. Permite autenticación y autorización centralizada.</li>
+                                    <li><strong>LDAP (Lightweight Directory Access Protocol):</strong> Protocolo usado por AD para consultas de directorio. Puerto 389 (636 para LDAPS).</li>
+                                    <li><strong>Kerberos:</strong> Protocolo de autenticación usado por AD. Proporciona tickets de seguridad para acceso a recursos sin reenviar contraseñas.</li>
+                                    <li><strong>DNS:</strong> Esencial para AD, resuelve nombres de dominio y localiza controladores de dominio.</li>
+                                    <li><strong>Visor de Eventos:</strong> Herramienta para auditoría de seguridad, registra inicios de sesión exitosos y fallidos.</li>
+                                </ul>
+                            </div>
+
+                            <div class="commands-box">
+                                <h4>Comandos Principales</h4>
+                                <div class="command-item">
+                                    <code>systeminfo | findstr /B /C:"Domain"</code> <span class="os-badge">Windows</span>
+                                    <p>Verifica el dominio al que pertenece el equipo</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>dsa.msc</code> <span class="os-badge">Windows Server</span>
+                                    <p>Abre Usuarios y equipos de Active Directory</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>eventvwr.msc</code> <span class="os-badge">Windows</span>
+                                    <p>Abre el Visor de eventos para auditoría</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>gpupdate /force</code> <span class="os-badge">Windows</span>
+                                    <p>Actualiza las políticas de grupo del dominio</p>
+                                </div>
+                                <div class="command-item">
+                                    <code>whoami /all</code> <span class="os-badge">Windows</span>
+                                    <p>Muestra usuario actual, grupos y privilegios</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actividades Realizadas -->
+                    <div class="lab-description">
+                        <h3>Actividades Realizadas</h3>
+                        <div class="activities-grid">
+                            <div class="activity-card">
+                                <h4>Actividad 1</h4>
+                                <p><strong>Verificación del dominio</strong></p>
+                                <ul>
+                                    <li>Inicio de sesión con credenciales de dominio</li>
+                                    <li>Comando systeminfo para verificar dominio</li>
+                                    <li>Validación de configuración DNS</li>
+                                    <li>Confirmación de conectividad con controlador de dominio</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Actividad 2</h4>
+                                <p><strong>Gestión de usuarios en AD</strong></p>
+                                <ul>
+                                    <li>Creación de OU (Unidad Organizativa) Laboratorio_SO</li>
+                                    <li>Creación del usuario usuario_lab en la OU</li>
+                                    <li>Configuración: forzar cambio de contraseña en próximo inicio</li>
+                                    <li>Asignación de permisos y grupos</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Actividad 3</h4>
+                                <p><strong>Autenticación en dominio</strong></p>
+                                <ul>
+                                    <li>Inicio de sesión como empresa\usuario_lab</li>
+                                    <li>Cambio obligatorio de contraseña inicial</li>
+                                    <li>Prueba con contraseña incorrecta (fallo intencional)</li>
+                                    <li>Validación exitosa con contraseña correcta</li>
+                                </ul>
+                            </div>
+
+                            <div class="activity-card">
+                                <h4>Actividades 4 y 5</h4>
+                                <p><strong>Auditoría y seguridad</strong></p>
+                                <ul>
+                                    <li>Análisis del Visor de Eventos → Seguridad</li>
+                                    <li>Evento 4624: Inicio de sesión exitoso</li>
+                                    <li>Evento 4625: Intento fallido de inicio de sesión</li>
+                                    <li>Medida paliativa: Bloqueo de cuenta tras intentos fallidos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 - Informe de Laboratorios - Aplicación de Sistemas Operativos</p>
+            <p>Escuela Politécnica del Ejército (ESPE)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
